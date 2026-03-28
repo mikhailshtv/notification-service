@@ -1,0 +1,70 @@
+run:
+  tests: true
+  modules-download-mode: mod
+  relative-path-mode: gitroot
+  build-tags: []
+
+issues:
+  exclude-dirs:
+    - config
+
+linters-settings:
+  funlen:
+    lines: 150
+    statements: 80
+  gci:
+    sections:
+      - standard
+      - prefix(github.com/mikhailshtv/notification-service)
+      - default
+    skip-generated: true
+    custom-order: true
+  gofumpt:
+    extra-rules: true
+    module-path: "github.com/mikhailshtv/notification-service"
+
+linters:
+  disable-all: true
+  enable:
+    - asciicheck
+    - copyloopvar
+    - dogsled
+    - dupl
+    - durationcheck
+    - errorlint
+    - funlen
+    - gci
+    - gocognit
+    - goconst
+    - gocritic
+    - gocyclo
+    - godot
+    - gofmt
+    - gofumpt
+    - gomoddirectives
+    - gomodguard
+    - goprintffuncname
+    - gosec
+    - gosimple
+    - govet
+    - importas
+    - ineffassign
+    - lll
+    - makezero
+    - misspell
+    - nestif
+    - nilerr
+    - nolintlint
+    - prealloc
+    - predeclared
+    - revive
+    - staticcheck
+    - stylecheck
+    - thelper
+    - tparallel
+    - typecheck
+    - unconvert
+    - unparam
+    - unused
+    - wastedassign
+    - whitespace
