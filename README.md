@@ -1,5 +1,5 @@
 [![Go Version](https://img.shields.io/github/go-mod/go-version/mikhailshtv/notification-service)](https://github.com/mikhailshtv/notification-service)
-[![Go Report Card](https://goreportcard.com/badge/github.com/mikhailshtv/notification-service)](https://goreportcard.com/report/github.com/mikhailshtv/notification-service)
+[![Go Report Card](https://goreportcard.com/badge/github.com/mikhailshtv/notification-service)](https://goreportcard.com/badge/github.com/mikhailshtv/notification-service)
 [![CI Pipeline](https://github.com/mikhailshtv/notification-service/actions/workflows/notification-service-ci.yml/badge.svg)](https://github.com/mikhailshtv/notification-service/actions/workflows/notification-service-ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
